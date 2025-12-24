@@ -1,0 +1,54 @@
+{
+  "name": "twikit-js",
+  "version": "1.0.0",
+  "description": "A Simple Twitter API Scraper for Node.js - No API key required",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:example": "node test-example.js",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "twitter",
+    "scraper",
+    "api",
+    "social-media",
+    "automation",
+    "bot"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "file-type": "^21.1.1",
+    "form-data": "^4.0.0",
+    "otplib": "^12.0.1",
+    "tough-cookie": "^6.0.0",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/tough-cookie": "^4.0.5",
+    "@types/ws": "^8.5.10",
+    "@typescript-eslint/eslint-plugin": "^8.50.1",
+    "@typescript-eslint/parser": "^8.50.1",
+    "eslint": "^9.39.2",
+    "jest": "^30.2.0",
+    "prettier": "^3.1.0",
+    "rimraf": "^6.1.2",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
